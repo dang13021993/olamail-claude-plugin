@@ -22,4 +22,4 @@ Connected apps: https://olacheap.com/dashboard/connect
 Privacy: https://olacheap.com/legal/privacy
 Support: https://olacheap.com/support
 
-This plugin exposes email functions only. It cannot manage website hosting, DNS, virtual servers, domain purchases or unrelated mailboxes. OAuth uses authorization code with PKCE S256 and dynamic client registration; a server-side Claude compatibility test is required before a directory submission.
+This plugin exposes email functions only. It cannot manage website hosting, DNS, virtual servers, domain purchases or unrelated mailboxes. Sign-in uses OAuth (authorization code with PKCE S256); the account owner chooses which mailboxes and permissions the connection gets, and can revoke it on OlaCheap.
